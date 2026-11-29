@@ -1,0 +1,23 @@
+.env
+data/
+node_modules/
+*.sqlite*
+.env.*
+!.env.example
+*.zip
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database and local data
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Dependencies and system files
+node_modules/
+.DS_Store
